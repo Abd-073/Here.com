@@ -1,0 +1,112 @@
+
+p{
+    font-size: 17px;
+}
+
+.rt-arrow{
+    color: rgb(22, 22, 22);
+}
+
+.discover-btn{
+    background-color: #85e0ce;
+    border: 1px solid #85e0ce;
+    border-radius: 35px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.767);
+
+}
+.discover-btn:hover{
+    background-color: #85e0ce9a;
+    transition: all 0.3s linear;
+    letter-spacing: 1px;
+}
+.navbar-expand-lg .navbar-collapse {
+    justify-content: flex-end;
+}
+.nav-item:last-child{
+    background-color: #85e0ce;
+    border-radius: 25px;
+    padding: 0 15px;
+}
+.nav-item:last-child:hover{
+    background-color: #85e0ce9a;
+    font-weight: 500;
+    letter-spacing: 1px;    
+    transition: all 0.3s linear;
+}
+.nav-item{
+    margin: 0 6px;
+}
+
+/* Banner Section */
+.banner-sect{
+    background-image: url(../images/ima.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 140px 0;
+
+}
+.brand-logo{
+    background-color: #dfdfdf;
+}
+.lm-btn{
+   padding: 8px 20px;
+   border-radius: 25px;
+   background-color: #85e0ce; 
+   border: 1px solid #85e0ce;
+}
+.lm-btn:hover{
+    background-color: #85e0ce9a;
+    transition: all 0.3s linear;
+    letter-spacing: 1px;
+}
+
+/* Global Attributes */
+.global{
+    background-color: #a9a8a833;
+}
+.fas{
+    font-size: 30px;
+
+}
+
+.form-sect{
+    background-color: #1b222c;
+    color: white;
+}
+
+.form-btn{
+    background-color: #1b222c00;
+}
+
+
+@media only screen and (max-width: 667px){
+    .middle-sect{
+        flex-direction: column-reverse;
+    }
+    .navbar-nav{
+        align-items: center;
+    }
+}
+
+/* Footer Area */
+
+footer{
+background-color: #3f454d;
+}
+
+.footer-links li a{
+    color: #ffffff7a;
+    text-decoration: none;
+    display: block;
+    padding-bottom: 10px;
+}
+
+.footer-links li a:hover{
+    color: gray;
+}
+
+footer hr{
+    border-top: 3px solid #ffffff7a;
+    border-radius: 5px;
+}
